@@ -1160,4 +1160,4 @@ Interested in:
 
 > **Don't just use the framework. Understand what the framework is doing underneath.**
 
-This project was built with that philosophy in mind.
+
